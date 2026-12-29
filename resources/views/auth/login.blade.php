@@ -26,6 +26,23 @@
               Bridge For Vendor
           </span>
 
+          <div class="alert alert-warning" role="alert" style="margin-top: 20px; border: 2px solid #dc3545; border-left: 8px solid #dc3545; background-color: #fff3cd; color: #721c24; border-radius: 10px; padding: 15px;">
+              <h4 style="font-size: 16px; font-weight: bold; color: #dc3545; margin-bottom: 8px;">
+                  <i class="fa fa-exclamation-triangle" aria-hidden="true"></i> PEMBERITAHUAN PENTING
+              </h4>
+              <p style="font-size: 13px; font-weight: bold; margin-bottom: 6px;">
+                  Akan ada proses migrasi pada awal tahun 2027 ke <span style="color: #dc3545; text-decoration: underline;"><a href="https://new.bridgeforvendor.com" target="_blank">new.bridgeforvendor.com</a></span>.
+              </p>
+              <p style="font-size: 13px; margin-bottom: 6px;">
+                  Login akan tetap menggunakan <b>username</b> dan <b>password</b> yang sama seperti sebelumnya.
+              </p>
+              <p style="font-size: 13px; font-weight: bold; margin-bottom: 0;">
+                  Aplikasi tidak dapat digunakan hingga pertengahan Januari 2027.
+              </p>
+          </div>
+
+
+
           @if ($errors->has('username'))
                 <div class="alert alert-danger alert-dismissible">
                     <h4 style="font-size: 15px;font-weight: bold;"> Error!</h4>
