@@ -31,13 +31,11 @@
                   <i class="fa fa-exclamation-triangle" aria-hidden="true"></i> PEMBERITAHUAN PENTING
               </h4>
               <p style="font-size: 13px; font-weight: bold; margin-bottom: 6px;">
-                  Akan ada proses migrasi pada awal tahun 2027 ke <span style="color: #dc3545; text-decoration: underline;"><a href="https://new.bridgeforvendor.com" target="_blank">new.bridgeforvendor.com</a></span>.
+                Aplikasi akan dimigrasikan ke versi baru mulai 1-7 Januari 2027.
+                Untuk mengakses versi baru, kunjungi <span style="color: #dc3545; text-decoration: underline;"><a href="https://new.bridgeforvendor.com" target="_blank">new.bridgeforvendor.com</a></span>.
               </p>
               <p style="font-size: 13px; margin-bottom: 6px;">
                   Login akan tetap menggunakan <b>username</b> dan <b>password</b> yang sama seperti sebelumnya.
-              </p>
-              <p style="font-size: 13px; font-weight: bold; margin-bottom: 0;">
-                  Aplikasi tidak dapat digunakan hingga pertengahan Januari 2027.
               </p>
           </div>
 
